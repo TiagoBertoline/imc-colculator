@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1019655343348",
+    "project_id": "crud-fatec-tiago",
+    "storage_bucket": "crud-fatec-tiago.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019655343348:android:16744347ce6ca82b4722a1",
+        "android_client_info": {
+          "package_name": "com.example.crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwI0NMZUHawaOV_wyZBF4a_uaUC4Y62V8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019655343348:android:5cd4f634a1cbf6bd4722a1",
+        "android_client_info": {
+          "package_name": "com.example.imccolculator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwI0NMZUHawaOV_wyZBF4a_uaUC4Y62V8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
